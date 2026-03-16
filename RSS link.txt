@@ -1,0 +1,66 @@
+# ========================================
+# Malaysia & ASEAN OSINT — RSS Feed List
+# ========================================
+# Duplicates removed, organized by source type.
+
+# --- Malaysian Mainstream News ---
+https://www.malaymail.com/feed/rss/malaysia
+https://www.thestar.com.my/rss/News
+https://www.thestar.com.my/rss/News/Nation
+https://www.thesundaily.my/rss/local
+https://www.freemalaysiatoday.com/feed/
+https://www.theborneopost.com/feed/
+https://www.malaysianow.com/feed/
+https://www.thevibes.com/rss
+https://www.malaysiakini.com/rss/en/news.rss
+http://english.astroawani.com/rss/national/public
+http://rss.astroawani.com/rss/latest/public
+https://says.com/my/rss
+https://www.hmetro.com.my/utama.xml/feed
+
+# --- Malaysian Business & Finance ---
+https://themalaysianreserve.com/feed/
+http://feeds.theedgemarkets.com/theedgemarkets/mytopstories.rss
+https://focusmalaysia.my/feed/
+
+# --- Malaysian Investigative / Independent ---
+http://www.sarawakreport.org/feed/
+https://www.malaysia-today.net/feed/
+http://aliran.com/feed
+http://cilisos.my/feed/
+
+# --- Malaysian Political Figures & Commentary ---
+http://chedet.cc/?feed=rss2
+http://blog.limkitsiang.com/feed/
+http://anwaribrahimblog.com/feed/
+http://www.mariammokhtar.com/feed/
+http://harismibrahim.wordpress.com/feed/
+http://anilnetto.com/feed/
+http://www.zunar.my/feed/
+http://www.zaid.my/?feed=rss2
+http://bersih.org/?feed=rss2
+
+# --- Malaysian Bloggers ---
+https://mediaumnolibaran.blogspot.com/feeds/posts/default
+http://syedsoutsidethebox.blogspot.com/feeds/posts/default
+http://rockybru.blogspot.com/feeds/posts/default
+http://darisungaiderhaka.blogspot.com/feeds/posts/default
+
+# --- Google News / Aggregators ---
+https://news.google.com/rss/search?q=politics%20in%20malaysia&hl=en-MY&gl=MY&ceid=MY%3Aen
+https://news.google.com/rss/topics/CAAqJggKIiBDQkFTRWdvSkwyMHZNR0puZVRZeEVnVmxiaTFIUWlnQVAB?hl=en-MY&gl=MY&ceid=MY%3Aen
+https://www.google.com/alerts/feeds/17422936520755129602/17812676385360555391
+http://feeds.malaysianews.net/rss/48cba686fe041718
+
+# --- ASEAN / Regional ---
+http://english.astroawani.com/rss/international/public
+https://www.channelnewsasia.com/rssfeeds/8395986
+https://asia.nikkei.com/rss/feed/nar
+http://www.scmp.com/rss/91/feed
+https://www.asiasentinel.com/feed/
+https://www.newmandala.org/feed/
+https://theasialive.com/feed
+https://asianmilitaryreview.com/feed/
+https://splash247.com/category/region/asia/feed/
+http://www.antaranews.com/en/rss/news.xml
+http://www.guardian.co.uk/world/malaysia/rss
